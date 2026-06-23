@@ -1,0 +1,44 @@
+{
+  "name": "@raredigits/11ty-rare-related-posts",
+  "version": "0.1.0",
+  "description": "Eleventy plugin: related-posts filter with curated picks and shared-label auto-fill. Works in Liquid and Nunjucks, configurable to any collection/field.",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./logic": "./src/related.js"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "eleventy",
+    "eleventy-plugin",
+    "11ty",
+    "related-posts",
+    "liquid",
+    "nunjucks"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/raredigits/11ty.git",
+    "directory": "11ty-rare-related-posts"
+  },
+  "homepage": "https://github.com/raredigits/11ty/tree/main/11ty-rare-related-posts",
+  "bugs": {
+    "url": "https://github.com/raredigits/11ty/issues"
+  },
+  "author": "Rare Digits Production <hi@raredigits.io> (https://raredigits.io)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "peerDependencies": {
+    "@11ty/eleventy": ">=3.0.0"
+  }
+}
